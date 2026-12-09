@@ -1,5 +1,42 @@
 # Changelog
 
+## v0.1.2-beta
+
+### English
+
+- Suppressed duplicate GTK4 window-control icons reported in Terminal Zash
+  0.8.58. The rule targets the image children of the standard minimize,
+  maximize/restore and close buttons. Existing state backgrounds, HiDPI
+  resources and GTK actions are preserved.
+- Documented the tested Chrome and Firefox Flatpak integration, targeted
+  rollback and persistence across a Chrome update. Added the tested native
+  title-bar setting for VS Code DEB on GNOME 50.1 and Wayland.
+- The generalized selector was visually validated in Terminal Zash 0.8.58
+  on Ubuntu 26.04.1 LTS, GNOME 50.1 and Wayland. Zash was launched normally
+  after installing the v0.1.2-beta archive with `--gtk4`. The themed window
+  controls appeared without overlapping native icons, temporary CSS or
+  special launch commands.
+- The GTK4 parser and all 12 automated tests passed. Full visual HiDPI
+  rendering and complete Libadwaita compatibility remain unverified.
+
+### Português
+
+- Ocultados os ícones duplicados de controles GTK4 observados no Terminal Zash
+  0.8.58. A regra seleciona as imagens filhas dos botões padrão de minimizar,
+  maximizar/restaurar e fechar. Os fundos dos estados, os recursos HiDPI e as
+  ações GTK foram preservados.
+- Documentadas a integração testada dos Flatpaks Chrome e Firefox, a reversão
+  seletiva e a persistência após uma atualização do Chrome. Incluída a opção
+  testada de barra nativa no VS Code DEB em GNOME 50.1 e Wayland.
+- O seletor generalizado foi validado visualmente no Terminal Zash 0.8.58
+  em Ubuntu 26.04.1 LTS, GNOME 50.1 e Wayland. Após instalar o pacote
+  v0.1.2-beta com `--gtk4`, o Zash foi aberto normalmente e exibiu os
+  controles do tema sem sobreposição de ícones nativos, CSS temporário ou
+  comandos especiais.
+- O parser GTK4 e os 12 testes automatizados passaram. A renderização visual
+  completa em HiDPI e a compatibilidade integral com Libadwaita seguem sem
+  validação.
+
 ## v0.1.1-beta
 
 ### English

@@ -75,6 +75,13 @@
 
 }
 
+// The button backgrounds draw the controls. Keep the native icon slots in place.
+windowcontrols > button.close > image,
+windowcontrols > button.maximize > image,
+windowcontrols > button.minimize > image {
+  opacity: 0;
+}
+
 // Window Close button
 windowcontrols {
   button {

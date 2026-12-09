@@ -1,6 +1,6 @@
 # Sweet Portable
 
-[![Version v0.1.1-beta](https://img.shields.io/badge/version-v0.1.1--beta-blue)](CHANGELOG.md)
+[![Version v0.1.2-beta](https://img.shields.io/badge/version-v0.1.2--beta-blue)](CHANGELOG.md)
 [![GPL version 3](https://img.shields.io/badge/license-GPL%20v3-blue)](LICENSE)
 ![Downloads badge placeholder](https://img.shields.io/badge/downloads-pending-lightgrey)
 
@@ -13,7 +13,7 @@ branch Ambar-Blue-Dark, revision `0ce3d72`.
 
 ### Install and uninstall
 
-Extract `Sweet-Portable-v0.1.1-beta.tar.gz` with a tool that preserves symbolic
+Extract `Sweet-Portable-v0.1.2-beta.tar.gz` with a tool that preserves symbolic
 links. The installer requires Bash, GNU coreutils and `flock` from util-linux.
 Run these commands from the extracted directory:
 
@@ -62,7 +62,64 @@ from the backup's `generated/` subdirectory before retrying. If a restored
 legacy link points to the removed Sweet Portable installation, it will need a
 valid target again. Running applications may need to be restarted.
 
+### Google Chrome and Firefox on Flatpak
+
+With Sweet Portable installed, grant each browser read-only access to the theme
+and select it through `GTK_THEME`. Fully quit and reopen each browser after
+changing its overrides.
+
+```bash
+flatpak override --user \
+    --filesystem="$HOME/.themes/Sweet-Portable:ro" \
+    --env=GTK_THEME=Sweet-Portable \
+    com.google.Chrome
+
+flatpak override --user \
+    --filesystem="$HOME/.themes/Sweet-Portable:ro" \
+    --env=GTK_THEME=Sweet-Portable \
+    org.mozilla.firefox
+```
+
+- **Chrome:** Open `chrome://settings/appearance` and select **GTK** or
+  **Use GTK theme** under **Theme**. The two Chrome overrides survived an
+  actual Chrome update during testing. [Chromium GTK theme integration](https://chromium.googlesource.com/chromium/src/+/HEAD/docs/linux/gtk_theme_integration.md)
+- **Firefox:** Open **Menu → More tools → Customize Toolbar**, enable
+  **Title Bar** at the bottom, and click **Done**. [Mozilla toolbar help](https://support.mozilla.org/en-US/kb/customize-firefox-controls-buttons-and-toolbars)
+
+To undo just these overrides, edit the file for the relevant app ID under
+`${XDG_DATA_HOME:-$HOME/.local/share}/flatpak/overrides/`. In `[Context]`, remove
+only the theme path's semicolon-delimited entry from `filesystems`, keeping the
+other entries. The path may appear as `~/.themes/Sweet-Portable:ro` or with the
+home directory expanded. If a different access mode for the same path existed
+before, restore that entry. In `[Environment]`, remove only
+`GTK_THEME=Sweet-Portable` or restore its previous value if it was set. If
+`GTK_THEME` was previously explicitly unset, restore that entry in
+`unset-environment` under `[Context]`. An app-wide `flatpak override --reset`
+would also clear unrelated overrides. Restore the previous Chrome theme or
+Firefox title-bar preference if desired, then restart the browser.
+[Flatpak override reference](https://docs.flatpak.org/en/latest/flatpak-command-reference.html#flatpak-override)
+
+### VS Code (DEB)
+
+On GNOME 50.1 with Wayland, the DEB build used the desktop window decorations
+with this user setting in `settings.json`:
+
+```json
+{
+    "window.titleBarStyle": "native"
+}
+```
+
+Quit VS Code completely and reopen it. **Dark Modern** is an optional editor
+color theme. The validated setup used the standard launcher and environment.
+
 ### Validation and limitations
+
+The generalized GTK4 window-control selector was visually validated in
+Terminal Zash 0.8.58 on Ubuntu 26.04.1 LTS, GNOME 50.1 and Wayland. After
+installing the v0.1.2-beta archive with `--gtk4`, launching Zash normally
+showed the themed controls without overlapping native icons. The test
+required neither temporary CSS nor special launch commands.
 
 On Ubuntu 26.04.1 LTS with GNOME 50.1 and Wayland, the v0.1.1-beta archive
 installed successfully with `--gtk4`. Both user CSS files were regular files
@@ -85,7 +142,7 @@ Sweet de EliverLara, branch Ambar-Blue-Dark, revisão `0ce3d72`.
 
 ### Instalação e desinstalação
 
-Extraia `Sweet-Portable-v0.1.1-beta.tar.gz` com uma ferramenta que preserve os
+Extraia `Sweet-Portable-v0.1.2-beta.tar.gz` com uma ferramenta que preserve os
 links simbólicos. O instalador requer Bash, GNU coreutils e `flock`, do pacote
 util-linux. Execute os comandos a partir da pasta extraída:
 
@@ -136,7 +193,65 @@ antigo restaurado que aponte para a instalação removida do Sweet Portable
 voltará a precisar de um destino válido. Pode ser necessário reiniciar os
 aplicativos abertos.
 
+### Google Chrome e Firefox no Flatpak
+
+Com o Sweet Portable instalado, dê a cada navegador acesso somente de leitura
+ao tema e selecione-o com `GTK_THEME`. Encerre completamente o navegador e
+abra-o novamente depois de alterar os overrides.
+
+```bash
+flatpak override --user \
+    --filesystem="$HOME/.themes/Sweet-Portable:ro" \
+    --env=GTK_THEME=Sweet-Portable \
+    com.google.Chrome
+
+flatpak override --user \
+    --filesystem="$HOME/.themes/Sweet-Portable:ro" \
+    --env=GTK_THEME=Sweet-Portable \
+    org.mozilla.firefox
+```
+
+- **Chrome.** Abra `chrome://settings/appearance` e selecione **GTK** ou
+  **Usar tema GTK** em **Tema**. Os dois overrides do Chrome foram preservados
+  após uma atualização real do navegador. [Integração GTK do Chromium](https://chromium.googlesource.com/chromium/src/+/HEAD/docs/linux/gtk_theme_integration.md)
+- **Firefox.** Abra **Menu → Mais ferramentas → Personalizar barra de
+  ferramentas**, marque **Barra de título** na parte inferior e clique em
+  **Concluído**. [Ajuda do Firefox](https://support.mozilla.org/pt-BR/kb/personalize-controles-botoes-e-barras-de-ferramentas)
+
+Para desfazer somente esses overrides, edite o arquivo do ID do aplicativo em
+`${XDG_DATA_HOME:-$HOME/.local/share}/flatpak/overrides/`. Em `[Context]`,
+remova de `filesystems` apenas a entrada do caminho do tema, delimitada por
+ponto e vírgula, e preserve as demais. O caminho pode aparecer como
+`~/.themes/Sweet-Portable:ro` ou com o diretório pessoal expandido. Se o mesmo
+caminho já tinha outro modo de acesso, restaure a entrada anterior. Em
+`[Environment]`, remova somente `GTK_THEME=Sweet-Portable` ou restaure seu
+valor anterior, se havia um. Se `GTK_THEME` estava explicitamente suprimida,
+restaure sua entrada em `unset-environment` na seção `[Context]`. Um
+`flatpak override --reset` apagaria também os outros overrides do aplicativo.
+Se desejar, restaure a preferência de tema do Chrome ou de barra de título do
+Firefox e reinicie o navegador. [Referência do Flatpak](https://docs.flatpak.org/en/latest/flatpak-command-reference.html#flatpak-override)
+
+### VS Code (DEB)
+
+Em GNOME 50.1 com Wayland, o pacote DEB usou as decorações da janela do
+ambiente com esta preferência de usuário em `settings.json`:
+
+```json
+{
+    "window.titleBarStyle": "native"
+}
+```
+
+Encerre completamente o VS Code e abra-o novamente. **Dark Modern** é um tema
+de cores opcional do editor. O teste usou o lançador e o ambiente padrão.
+
 ### Validação e limitações
+
+O seletor generalizado dos controles GTK4 foi validado visualmente no
+Terminal Zash 0.8.58 em Ubuntu 26.04.1 LTS, GNOME 50.1 e Wayland. Após
+instalar o pacote v0.1.2-beta com `--gtk4`, a abertura normal do Zash exibiu
+os controles do tema sem a sobreposição dos ícones nativos. O teste dispensou
+CSS temporário e comandos especiais de inicialização.
 
 Em Ubuntu 26.04.1 LTS com GNOME 50.1 e Wayland, a instalação do pacote
 v0.1.1-beta com `--gtk4` foi concluída. Os dois arquivos CSS eram regulares

@@ -4686,6 +4686,11 @@ window {
   window.ssd {
     box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.75); }
 
+windowcontrols > button.close > image,
+windowcontrols > button.maximize > image,
+windowcontrols > button.minimize > image {
+  opacity: 0; }
+
 windowcontrols button.close, windowcontrols button.maximize, windowcontrols button.minimize {
   min-width: 20px;
   min-height: 20px;
