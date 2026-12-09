@@ -10,6 +10,13 @@ gnome-shell/dark-and-white/
 gnome-shell/dark/
 gnome-shell/light/
 
-install.sh
 *.tar
 
+
+# Local tooling, Python bytecode and release artifacts
+/.agents/
+/.aws/
+/.codex/
+__pycache__/
+*.py[cod]
+/dist/

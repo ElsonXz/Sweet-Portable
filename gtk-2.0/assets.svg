@@ -1084,7 +1084,6 @@
       <a
          inkscape:export-ydpi="90"
          inkscape:export-xdpi="90"
-         inkscape:export-filename="/home/juraj/Projekty/gnome-themes-standard/themes/Adwaita/gtk-2.0/Scrollbars/slider.png"
          inkscape:label="#a5307"
          transform="translate(-62,34)"
          id="a5307">
@@ -1156,7 +1155,6 @@
     <g
        id="scrollbar-vert-trough"
        inkscape:label="#g5368"
-       inkscape:export-filename="/home/juraj/Projekty/gnome-themes-standard/themes/Adwaita/gtk-2.0/Scrollbars/trough-scrollbar-vert-test.png"
        inkscape:export-xdpi="90"
        inkscape:export-ydpi="90"
        transform="translate(20)">
@@ -1179,7 +1177,6 @@
        id="scrollbar-horz-trough"
        inkscape:label="#g9323"
        transform="translate(20,-5)"
-       inkscape:export-filename="/home/juraj/Projekty/gnome-themes-standard/themes/Adwaita/gtk-2.0/Scrollbars/trough-scrollbar-h.png"
        inkscape:export-xdpi="90"
        inkscape:export-ydpi="90">
       <rect
@@ -1213,7 +1210,6 @@
          id="a4715"
          transform="rotate(90,262.75,-18.75)"
          inkscape:label="#a5307"
-         inkscape:export-filename="/home/juraj/Projekty/gnome-themes-standard/themes/Adwaita/gtk-2.0/Scrollbars/slider.png"
          inkscape:export-xdpi="90"
          inkscape:export-ydpi="90">
         <rect
@@ -1291,7 +1287,6 @@
        x="474"
        y="7"
        inkscape:label="#rect4723"
-       inkscape:export-filename="/home/juraj/Projekty/gnome-themes-standard/themes/Adwaita/gtk-2.0/Menu-Menubar/menubar.png"
        inkscape:export-xdpi="90"
        inkscape:export-ydpi="90" />
     <rect
@@ -1301,7 +1296,6 @@
        height="3"
        x="311"
        y="7"
-       inkscape:export-filename="/home/juraj/Projekty/gnome-themes-standard/themes/Adwaita/gtk-2.0/Menu-Menubar/menubar-button.png"
        inkscape:export-xdpi="90"
        inkscape:export-ydpi="90"
        inkscape:label="#rect4726" />
@@ -1524,7 +1518,6 @@
     <rect
        inkscape:export-ydpi="90"
        inkscape:export-xdpi="90"
-       inkscape:export-filename="/home/juraj/Projekty/gnome-themes-standard/themes/Adwaita/gtk-2.0/Menu-Menubar/menubar.png"
        inkscape:label="#rect4723"
        y="7.5"
        x="476.5"
@@ -3060,7 +3053,6 @@
        transform="matrix(-1,0,0,1,618,0)"
        inkscape:export-ydpi="90"
        inkscape:export-xdpi="90"
-       inkscape:export-filename="/home/juraj/Projekty/gnome-themes-standard/themes/Adwaita/gtk-2.0/Scrollbars/trough-scrollbar-vert-test.png"
        inkscape:label="#g5368"
        id="scrollbar-vert-trough-rtl">
       <rect

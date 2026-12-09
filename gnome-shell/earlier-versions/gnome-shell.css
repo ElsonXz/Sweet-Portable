@@ -170,32 +170,32 @@ StScrollBar {
 .check-box StBin {
   width: 24px;
   height: 22px;
-  background-image: url("assets/checkbox-off.svg"); }
+  background-image: url("../assets/checkbox-off.svg"); }
 .check-box:focus, .check-box:hover StBin {
-  background-image: url("assets/checkbox-off-focused.svg"); }
+  background-image: url("../assets/checkbox-off-focused.svg"); }
 .check-box:checked StBin {
-  background-image: url("assets/checkbox.svg"); }
+  background-image: url("../assets/checkbox.svg"); }
 .check-box:focus:checked StBin {
-  background-image: url("assets/checkbox-focused.svg"); }
+  background-image: url("../assets/checkbox-focused.svg"); }
 
 /* Switches */
 .toggle-switch {
   width: 65px;
   height: 22px;
   background-size: contain;
-  background-image: url("assets/toggle-off.svg"); }
+  background-image: url("../assets/toggle-off.svg"); }
   .toggle-switch:checked {
-    background-image: url("assets/toggle-on.svg"); }
+    background-image: url("../assets/toggle-on.svg"); }
 
 .toggle-switch-us {
-  background-image: url("assets/toggle-off.svg"); }
+  background-image: url("../assets/toggle-off.svg"); }
   .toggle-switch-us:checked {
-    background-image: url("assets/toggle-on.svg"); }
+    background-image: url("../assets/toggle-on.svg"); }
 
 .toggle-switch-intl {
-  background-image: url("assets/toggle-off.svg"); }
+  background-image: url("../assets/toggle-off.svg"); }
   .toggle-switch-intl:checked {
-    background-image: url("assets/toggle-on.svg"); }
+    background-image: url("../assets/toggle-on.svg"); }
 
 /* links */
 .shell-link {
@@ -676,10 +676,10 @@ StScrollBar {
   border-radius: 8px; }
 
 .ws-switcher-active-up {
-  background-image: url("assets/ws-switch-arrow-up.png"); }
+  background-image: url("../assets/ws-switch-arrow-up.png"); }
 
 .ws-switcher-active-down {
-  background-image: url("assets/ws-switch-arrow-down.png"); }
+  background-image: url("../assets/ws-switch-arrow-down.png"); }
 
 .ws-switcher-box {
   height: 50px;
@@ -908,14 +908,14 @@ StScrollBar {
     background-color: rgba(16, 16, 19, 0.05); }
 
 .calendar-change-month-back {
-  background-image: url("assets/calendar-arrow-left.svg"); }
+  background-image: url("../assets/calendar-arrow-left.svg"); }
   .calendar-change-month-back:rtl {
-    background-image: url("assets/calendar-arrow-right.svg"); }
+    background-image: url("../assets/calendar-arrow-right.svg"); }
 
 .calendar-change-month-forward {
-  background-image: url("assets/calendar-arrow-right.svg"); }
+  background-image: url("../assets/calendar-arrow-right.svg"); }
   .calendar-change-month-forward:rtl {
-    background-image: url("assets/calendar-arrow-left.svg"); }
+    background-image: url("../assets/calendar-arrow-left.svg"); }
 
 .calendar-change-month-back StIcon,
 .calendar-change-month-forward StIcon {
@@ -974,7 +974,7 @@ StScrollBar {
 .calendar-day-with-events {
   color: white;
   font-weight: bold;
-  background-image: url("assets/calendar-today.svg"); }
+  background-image: url("../assets/calendar-today.svg"); }
 
 .calendar-other-month-day {
   color: #828385;
@@ -1127,7 +1127,7 @@ StScrollBar {
   padding: 0 4px; }
 
 #appMenu {
-  spinner-image: url("assets/process-working.svg");
+  spinner-image: url("../assets/process-working.svg");
   spacing: 4px; }
   #appMenu .label-shadow {
     color: transparent; }
@@ -1158,11 +1158,11 @@ StScrollBar {
 .ripple-box {
   width: 52px;
   height: 52px;
-  background-image: url("assets/corner-ripple-ltr.png");
+  background-image: url("../assets/corner-ripple-ltr.png");
   background-size: contain; }
 
 .ripple-box:rtl {
-  background-image: url("assets/corner-ripple-rtl.png"); }
+  background-image: url("../assets/corner-ripple-rtl.png"); }
 
 .popup-menu-arrow {
   width: 16px;
@@ -1173,7 +1173,7 @@ StScrollBar {
 
 .window-close {
   background-color: transparent;
-  background-image: url("assets/close-window.svg");
+  background-image: url("../assets/close-window.svg");
   background-size: 32px;
   border: none;
   box-shadow: none;
@@ -1361,7 +1361,7 @@ StScrollBar {
   #dash:rtl {
     border-radius: 9px 0 0 9px; }
   #dash .placeholder {
-    background-image: url("assets/dash-placeholder.svg");
+    background-image: url("../assets/dash-placeholder.svg");
     background-size: contain;
     height: 24px; }
   #dash .empty-dash-drop-target {
@@ -1970,7 +1970,7 @@ StScrollBar {
   box-shadow: 0px 2px 4px rgba(0, 0, 0, 0.4); }
 
 #lockDialogGroup {
-  background: #2e3436 url(resource:///org/gnome/shell/theme/noise-texture.png);
+  background: #2e3436 url(../assets/noise-texture.png);
   background-repeat: repeat; }
 
 #screenShieldNotifications StButton#vhandle, #screenShieldNotifications StButton#hhandle {

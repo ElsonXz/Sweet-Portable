@@ -109,21 +109,30 @@
 }
 
 
-// selection-mode unchecked
+// Selection mode has dedicated artwork for these four checkbox states.
 @each $s,$un in ('','-unchecked'),
                   (':hover', '-unchecked-hover'),
                   (':active', '-unchecked-active'),
-                  (':backdrop', '-unchecked-backdrop'),
-                  (':disabled', '-unchecked-insensitive'),
-                  (':disabled:backdrop', '-unchecked-backdrop-insensitive') {
+                  (':backdrop', '-unchecked-backdrop') {
   .view.content-view check#{$s},
   .view.content-view.check#{$s}{
-    -gtk-icon-source: -gtk-scaled(url("../assets/selection-mode-checkbox#{$un}.png"),url("../assets/checkbox#{$un}@2.png"));
+    -gtk-icon-source: -gtk-scaled(url("../assets/selection-mode-checkbox#{$un}.png"),url("../assets/selection-mode-checkbox#{$un}@2.png"));
     -gtk-icon-shadow: none;
   }
-  .view.content-view radio#{$s},
-  .view.content-view.radio#{$s}{
-    -gtk-icon-source: -gtk-scaled(url("../assets/selection-mode-radio#{$un}.png"),url("../assets/radio#{$un}@2.png"));
+}
+
+@each $state,$suffix in (':disabled', '-insensitive'),
+                        (':disabled:backdrop', '-insensitive-backdrop') {
+  .view.content-view check#{$state},
+  .view.content-view.check#{$state} {
+    -gtk-icon-source: -gtk-scaled(url("../assets/checkbox-unchecked#{$suffix}.png"),url("../assets/checkbox-unchecked#{$suffix}@2.png"));
+    -gtk-icon-shadow: none;
+  }
+}
+
+@each $state in '', ':hover', ':active', ':backdrop', ':disabled', ':disabled:backdrop' {
+  .view.content-view radio#{$state},
+  .view.content-view.radio#{$state} {
     -gtk-icon-shadow: none;
   }
 }

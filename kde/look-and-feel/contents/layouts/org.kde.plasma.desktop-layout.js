@@ -34,9 +34,6 @@ var layout = {
                 },
                 "/General": {
                     "showToolbox": "false"
-                },
-                "/Wallpaper/org.kde.image/General": {
-                    "Image": "file:///home/lara/Imágenes/stretched-1366-768-320259.jpg"
                 }
             },
             "wallpaperPlugin": "org.kde.image"

@@ -143,11 +143,11 @@ StScrollBar {
   StBin {
     width: 24px;
     height: 22px;
-    background-image: url("assets/checkbox-off.svg");
+    background-image: url("../assets/checkbox-off.svg");
   }
-  &:focus, &:hover StBin { background-image: url("assets/checkbox-off-focused.svg"); }
-  &:checked StBin { background-image: url("assets/checkbox.svg"); }
-  &:focus:checked StBin { background-image: url("assets/checkbox-focused.svg"); }
+  &:focus, &:hover StBin { background-image: url("../assets/checkbox-off-focused.svg"); }
+  &:checked StBin { background-image: url("../assets/checkbox.svg"); }
+  &:focus:checked StBin { background-image: url("../assets/checkbox-focused.svg"); }
 }
 
 /* Switches */
@@ -156,14 +156,14 @@ StScrollBar {
   height: 22px;
   background-size: contain;
   //Gnome 3.32//
-  background-image: url("assets/toggle-off.svg");
-  &:checked { background-image: url("assets/toggle-on.svg"); }
+  background-image: url("../assets/toggle-off.svg");
+  &:checked { background-image: url("../assets/toggle-on.svg"); }
 }
 
   @each $v in us, intl {
     .toggle-switch-#{$v} {
-      background-image: url("assets/toggle-off.svg");
-      &:checked { background-image: url("assets/toggle-on.svg"); }
+      background-image: url("../assets/toggle-off.svg");
+      &:checked { background-image: url("../assets/toggle-on.svg"); }
     }
   }
 
@@ -737,10 +737,10 @@ StScrollBar {
     border-radius: 8px;
   }
   .ws-switcher-active-up {
-    background-image: url("assets/ws-switch-arrow-up.png"); }
+    background-image: url("../assets/ws-switch-arrow-up.png"); }
 
   .ws-switcher-active-down {
-    background-image: url("assets/ws-switch-arrow-down.png"); }
+    background-image: url("../assets/ws-switch-arrow-down.png"); }
 
   .ws-switcher-box {
     height: 50px;
@@ -1013,12 +1013,12 @@ StScrollBar {
     }
 
     .calendar-change-month-back { //arrow back
-      background-image: url("assets/calendar-arrow-left.svg");
-      &:rtl { background-image: url("assets/calendar-arrow-right.svg"); }
+      background-image: url("../assets/calendar-arrow-left.svg");
+      &:rtl { background-image: url("../assets/calendar-arrow-right.svg"); }
     }
     .calendar-change-month-forward { //arrow foreward
-      background-image: url("assets/calendar-arrow-right.svg");
-      &:rtl { background-image: url("assets/calendar-arrow-left.svg"); }
+      background-image: url("../assets/calendar-arrow-right.svg");
+      &:rtl { background-image: url("../assets/calendar-arrow-left.svg"); }
     }
 
     .calendar-change-month-back StIcon,
@@ -1085,7 +1085,7 @@ StScrollBar {
       .calendar-day-with-events {
         color: lighten($fg_color,10%);
         font-weight: bold;
-        background-image: url("assets/calendar-today.svg");
+        background-image: url("../assets/calendar-today.svg");
       }
       .calendar-other-month-day {
         color: $insensitive_fg_color;
@@ -1274,7 +1274,7 @@ StScrollBar {
   }
 
   #appMenu {
-    spinner-image: url("assets/process-working.svg");
+    spinner-image: url("../assets/process-working.svg");
     spacing: 4px;
 
     .label-shadow { color: transparent; }
@@ -1312,12 +1312,12 @@ StScrollBar {
 .ripple-box {
   width: 52px;
   height: 52px;
-  background-image: url("assets/corner-ripple-ltr.png");
+  background-image: url("../assets/corner-ripple-ltr.png");
   background-size: contain;
 }
 
 .ripple-box:rtl {
-  background-image: url("assets/corner-ripple-rtl.png");
+  background-image: url("../assets/corner-ripple-rtl.png");
 }
 
 // not really top bar only
@@ -1328,7 +1328,7 @@ StScrollBar {
 
 .window-close {
   background-color: transparent;
-  background-image: url("assets/close-window.svg");
+  background-image: url("../assets/close-window.svg");
   background-size: 32px;
   border: none;
   box-shadow: none;
@@ -1517,7 +1517,7 @@ StScrollBar {
     }
 
     .placeholder {
-      background-image: url("assets/dash-placeholder.svg");
+      background-image: url("../assets/dash-placeholder.svg");
       background-size: contain;
       height: 24px;
     }
@@ -2107,7 +2107,7 @@ StScrollBar {
 }
 
 #lockDialogGroup {
-  background: #2e3436 url(resource:///org/gnome/shell/theme/noise-texture.png);
+  background: #2e3436 url(../assets/noise-texture.png);
   background-repeat: repeat;
 }
 
