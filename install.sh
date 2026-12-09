@@ -9,11 +9,16 @@ themes=${HOME:?HOME is required}/.themes
 target=$themes/$name
 
 fail() { printf '%s\n' "$*" >&2; exit 1; }
+gtk4=false
 case "${1:-install}" in
     install|uninstall) action=${1:-install} ;;
-    *) fail "Usage: $0 [install|uninstall]" ;;
+    *) fail "Usage: $0 [install [--gtk4]|uninstall]" ;;
 esac
-[[ $# -le 1 ]] || fail "Usage: $0 [install|uninstall]"
+if [[ $action == install && $# == 2 && $2 == --gtk4 ]]; then
+    gtk4=true
+elif [[ $# -gt 1 ]]; then
+    fail "Usage: $0 [install [--gtk4]|uninstall]"
+fi
 [[ $HOME == /* && $HOME != / ]] || fail 'HOME must be an absolute user directory'
 [[ ! -L $themes ]] || fail "Refusing symbolic link: $themes"
 if [[ $action == uninstall && ! -e $themes ]]; then
@@ -29,6 +34,10 @@ owned() {
 }
 if [[ -e $target || -L $target ]]; then
     owned || fail "Refusing to modify an unmanaged theme: $target"
+fi
+
+if [[ $action == uninstall && ( -e $themes/.sweet-portable-gtk4 || -L $themes/.sweet-portable-gtk4 ) ]]; then
+    python3 "$source_dir/gtk4-config.py" remove "$target"
 fi
 
 staging=
@@ -60,6 +69,11 @@ if [[ $action == install ]]; then
     mv -nT -- "$staging" "$target"
     [[ ! -e $staging ]] || fail "Destination appeared during installation: $target"
     staging=
+    if $gtk4 && ! python3 "$source_dir/gtk4-config.py" apply "$target"; then
+        staging=$(mktemp -d -- "$themes/.sweet-portable-stage.XXXXXXXX")
+        mv -T -- "$target" "$staging/$name"
+        fail 'GTK4 activation failed; previous theme installation restored if present.'
+    fi
     printf 'Installed %s\n' "$target"
 else
     printf 'Uninstalled %s\n' "$target"

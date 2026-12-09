@@ -1,5 +1,44 @@
 # Changelog
 
+## v0.1.1-beta
+
+### English
+
+- Fixed GTK4 resource lookup when user styles are loaded from the configuration
+  directory. A direct symbolic link made GTK resolve `../assets/` from the
+  link's location, hiding window controls in Nautilus. The opt-in installer
+  creates regular CSS files that import the installed stylesheets via absolute,
+  percent-encoded file URIs.
+- Preserves previous GTK4 files and symbolic links across reinstalls and restores
+  them on uninstall. Files edited after activation are protected. The theme's
+  relative URLs and HiDPI artwork are unchanged.
+- Verified the portable archive with `--gtk4` on Ubuntu 26.04.1 LTS, GNOME 50.1
+  and Wayland. Both CSS files were regular files with absolute imports. With
+  the temporary assets link removed, Nautilus showed all three window controls
+  and logged only its normal Tracker3 connection message.
+- The eight switch image declarations flagged in the sandbox loaded without
+  invalid images when the GTK image decoder could run, even without a display.
+  Full visual HiDPI rendering and Libadwaita compatibility remain unverified.
+
+### Português
+
+- Corrigida a resolução dos recursos GTK4 na configuração do usuário. Com
+  links simbólicos diretos, o GTK resolvia `../assets/` a partir do local
+  dos links, ocultando os botões de janela no Nautilus. A opção explícita do
+  instalador cria arquivos CSS regulares que importam as folhas instaladas
+  por URIs de arquivo absolutas e codificadas.
+- Arquivos e links anteriores são preservados durante reinstalações e
+  restaurados na desinstalação. Edições feitas após a ativação são protegidas.
+  Os caminhos relativos e a arte HiDPI do tema foram preservados.
+- O pacote portátil foi validado com `--gtk4` no Ubuntu 26.04.1 LTS, GNOME 50.1
+  e Wayland. Os dois arquivos CSS eram regulares e usavam imports absolutos.
+  Com o link temporário de recursos removido, os três botões de janela do
+  Nautilus ficaram visíveis e o log registrou apenas a conexão normal ao Tracker3.
+- As oito declarações de imagem dos switches sinalizadas no sandbox carregaram
+  sem imagens inválidas quando o decodificador do GTK pôde funcionar, mesmo sem
+  display. A renderização visual completa em HiDPI e a compatibilidade integral
+  com Libadwaita seguem sem validação.
+
 ## v0.1.0-beta
 
 ### Added
