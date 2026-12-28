@@ -2,9 +2,8 @@
 
 [![Version v0.1.2-beta](https://img.shields.io/badge/version-v0.1.2--beta-blue)](CHANGELOG.md)
 [![GPL version 3](https://img.shields.io/badge/license-GPL%20v3-blue)](LICENSE)
-![Downloads badge placeholder](https://img.shields.io/badge/downloads-pending-lightgrey)
+[![Downloads](https://img.shields.io/github/downloads/ElsonXz/Sweet-Portable/total?color=blue)](https://github.com/ElsonXz/Sweet-Portable/releases)
 
-The downloads badge is a placeholder until the public repository and release exist.
 
 ## English
 
