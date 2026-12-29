@@ -1,5 +1,25 @@
 # Changelog
 
+## v0.1.3-beta
+
+### English
+
+- Fixed the **Open** button contrast in the Nautilus 50 file chooser. Enabled
+  confirmation buttons use white text on Ambar blue. Disabled and destructive
+  actions keep their existing styling.
+- Automated checks covered the light and dark GTK4 stylesheets. Visual approval
+  on NitroX covered dark mode. Full visual HiDPI rendering and complete
+  Libadwaita compatibility remain unverified.
+
+### Português
+
+- Corrigido o contraste do botão **Abrir** no seletor de arquivos do Nautilus 50.
+  O botão de confirmação habilitado usa texto branco sobre azul Ambar. Ações
+  desabilitadas e destrutivas mantêm o estilo anterior.
+- As verificações automatizadas cobriram as folhas GTK4 clara e escura.
+  A aprovação visual no NitroX cobriu o modo escuro. A validação visual completa
+  em HiDPI e a compatibilidade integral com Libadwaita seguem pendentes.
+
 ## v0.1.2-beta
 
 ### English

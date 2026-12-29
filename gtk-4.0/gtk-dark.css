@@ -1692,6 +1692,13 @@ filechooser .dialog-action-box {
 filechooser #pathbarbox {
   border-bottom: 1px solid #101013; }
 
+.nautilus-file-chooser button.pill:not(.destructive-action):not(:disabled) {
+  background: #005ed1;
+  color: white;
+  opacity: 1; }
+  .nautilus-file-chooser button.pill:not(.destructive-action):not(:disabled) > label {
+    color: inherit; }
+
 filechooserbutton:drop(active) {
   box-shadow: none;
   border-color: transparent; }

@@ -1,9 +1,8 @@
 # Sweet Portable
 
-[![Version v0.1.2-beta](https://img.shields.io/badge/version-v0.1.2--beta-blue)](CHANGELOG.md)
+[![Version v0.1.3-beta](https://img.shields.io/badge/version-v0.1.3--beta-blue)](CHANGELOG.md)
 [![GPL version 3](https://img.shields.io/badge/license-GPL%20v3-blue)](LICENSE)
 [![Downloads](https://img.shields.io/github/downloads/ElsonXz/Sweet-Portable/total?color=blue)](https://github.com/ElsonXz/Sweet-Portable/releases)
-
 
 ## English
 
@@ -12,7 +11,7 @@ branch Ambar-Blue-Dark, revision `0ce3d72`.
 
 ### Install and uninstall
 
-Extract `Sweet-Portable-v0.1.2-beta.tar.gz` with a tool that preserves symbolic
+Extract `Sweet-Portable-v0.1.3-beta.tar.gz` with a tool that preserves symbolic
 links. The installer requires Bash, GNU coreutils and `flock` from util-linux.
 Run these commands from the extracted directory:
 
@@ -114,6 +113,10 @@ color theme. The validated setup used the standard launcher and environment.
 
 ### Validation and limitations
 
+The v0.1.3-beta fixes the **Open** button contrast in the Nautilus 50 file
+chooser. Automated checks covered both GTK4 stylesheets. The fix was visually
+approved in dark mode on NitroX.
+
 The generalized GTK4 window-control selector was visually validated in
 Terminal Zash 0.8.58 on Ubuntu 26.04.1 LTS, GNOME 50.1 and Wayland. After
 installing the v0.1.2-beta archive with `--gtk4`, launching Zash normally
@@ -141,7 +144,7 @@ Sweet de EliverLara, branch Ambar-Blue-Dark, revisão `0ce3d72`.
 
 ### Instalação e desinstalação
 
-Extraia `Sweet-Portable-v0.1.2-beta.tar.gz` com uma ferramenta que preserve os
+Extraia `Sweet-Portable-v0.1.3-beta.tar.gz` com uma ferramenta que preserve os
 links simbólicos. O instalador requer Bash, GNU coreutils e `flock`, do pacote
 util-linux. Execute os comandos a partir da pasta extraída:
 
@@ -245,6 +248,10 @@ Encerre completamente o VS Code e abra-o novamente. **Dark Modern** é um tema
 de cores opcional do editor. O teste usou o lançador e o ambiente padrão.
 
 ### Validação e limitações
+
+A v0.1.3-beta corrige o contraste do botão **Abrir** no seletor de arquivos
+do Nautilus 50. As verificações automatizadas cobriram as duas folhas GTK4.
+A correção foi aprovada visualmente no modo escuro no NitroX.
 
 O seletor generalizado dos controles GTK4 foi validado visualmente no
 Terminal Zash 0.8.58 em Ubuntu 26.04.1 LTS, GNOME 50.1 e Wayland. Após

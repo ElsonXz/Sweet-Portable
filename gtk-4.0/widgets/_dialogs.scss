@@ -46,6 +46,15 @@ filechooser {
   #pathbarbox { border-bottom: 1px solid $bg_color; }
 }
 
+// The portal accept button uses .pill, including its overwrite confirmation.
+.nautilus-file-chooser button.pill:not(.destructive-action):not(:disabled) {
+  background: #005ed1;
+  color: white;
+  opacity: 1;
+
+  > label { color: inherit; }
+}
+
 filechooserbutton:drop(active) {
   box-shadow: none;
   border-color: transparent;
